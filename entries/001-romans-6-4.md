@@ -1,5 +1,5 @@
-# Trial one, changed: newness of life never wears out.
+# Trial one, changed again: the new road has no toll.
 
 Romans 6:4
 
-Trial one, changed: newness of life never wears out.
+Trial one, changed again: the new road has no toll.
