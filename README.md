@@ -4,7 +4,7 @@ Made-up sentences for testing BA.
 
 ## Commentary
 
-- [Trial one, third change: grace keeps the lamp lit.](entries/001-romans-6-4.md), Romans 6:4
+- [Trial one, fourth change: the door stays open.](entries/001-romans-6-4.md), Romans 6:4
 - [Trial two: grace carries what the law could only weigh.](entries/002-romans-6-14.md), Romans 6:14
 - [Trial three: no condemnation means the case is closed.](entries/003-romans-8-1.md), Romans 8:1
 

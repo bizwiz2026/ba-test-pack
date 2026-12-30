@@ -1,5 +1,5 @@
-# Trial one, third change: grace keeps the lamp lit.
+# Trial one, fourth change: the door stays open.
 
 Romans 6:4
 
-Trial one, third change: grace keeps the lamp lit.
+Trial one, fourth change: the door stays open.
