@@ -1,5 +1,5 @@
-# Trial one: newness of life is a new road, “not” an old one repaired.
+# Trial one, changed: newness of life never wears out.
 
 Romans 6:4
 
-Trial one: newness of life is a new road, “not” an old one repaired.
+Trial one, changed: newness of life never wears out.
