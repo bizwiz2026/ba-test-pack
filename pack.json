@@ -1,0 +1,40 @@
+{
+ "ba_pack": 1,
+ "name": "BA trial pack",
+ "about": "Made-up sentences for testing BA.",
+ "author": "",
+ "licence": "CC BY-NC 4.0",
+ "entries": [
+  {
+   "title": "Trial one: newness of life is a new road, “not” an old one repaired.",
+   "text": "Trial one: newness of life is a new road, “not” an old one repaired.",
+   "start": 45006004,
+   "end": 45006004,
+   "passage": "Romans 6:4",
+   "tags": [],
+   "source": "",
+   "video": null
+  },
+  {
+   "title": "Trial two: grace carries what the law could only weigh.",
+   "text": "Trial two: grace carries what the law could only weigh.",
+   "start": 45006014,
+   "end": 45006014,
+   "passage": "Romans 6:14",
+   "tags": [],
+   "source": "Written by AI: Some Chatbot, December 30, 2026",
+   "video": null
+  },
+  {
+   "title": "Trial three: no condemnation means the case is closed.",
+   "text": "Trial three: no condemnation means the case is closed.",
+   "start": 45008001,
+   "end": 45008001,
+   "passage": "Romans 8:1",
+   "tags": [],
+   "source": "By Example, Ann, A Made-up Book (2020)",
+   "video": null
+  }
+ ],
+ "resources": []
+}
